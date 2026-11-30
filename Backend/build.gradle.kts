@@ -5,7 +5,7 @@ plugins {
     jacoco
     checkstyle
     pmd
-    id("com.github.spotbugs") version "6.5.13"
+    id("com.github.spotbugs") version "6.5.15"
 }
 
 group = "com.media-sanctum"
